@@ -36,6 +36,30 @@
       "sha256": "38aee14cf6d9b731eeb3890f324bab78346a45809c261862281a0b9cad2b245a",
       "created_at": "2026-12-31",
       "notes": "Intel 芯片 Mac 安装包"
+    },
+    {
+      "version": "1.0.2",
+      "channel": "stable",
+      "platform": "macos",
+      "arch": "arm64",
+      "filename": "ai-commit-board-worker-1.0.2-macos-arm64.zip",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.2/ai-commit-board-worker-1.0.2-macos-arm64.zip",
+      "size": 20619430,
+      "sha256": "fcbcf349fd2202b9da9b5fff03caefd53f7f4772bf5a6c752d032bbd0d06c6af",
+      "created_at": "2026-12-31",
+      "notes": "修复桌面端界面加载方式（本地路径 + 内置 HTTP 服务）、关闭窗口默认退出、设置页退出应用、Worker 父进程看护"
+    },
+    {
+      "version": "1.0.2",
+      "channel": "stable",
+      "platform": "windows",
+      "arch": "x64",
+      "filename": "ai-commit-board-worker-1.0.2-windows-x64-setup.exe",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.2/ai-commit-board-worker-1.0.2-windows-x64-setup.exe",
+      "size": 18743669,
+      "sha256": "85c621537d64daa818531139cabb3b126ede1a97b0d672914652ce42b2d0ba83",
+      "created_at": "2026-12-31",
+      "notes": "修复 ERR_FILE_NOT_FOUND、关闭窗口退出与退出应用按钮、Worker 孤儿进程看护、卸载清理进程/自启/用户数据"
     }
   ]
 }
