@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>下载 AI Commit Board Worker</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./download.css?v=1" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="brand"><span class="logo" aria-hidden="true"></span><span>AI Commit Board</span></div>
+      <h1>下载 Worker 桌面端</h1>
+      <p class="lead">页面会自动识别你的系统（macOS / Windows）并给出对应的安装包，点一下按钮就是浏览器直接下载，安装包托管在 GitHub Releases，不需要装 Python，也不需要跑脚本。</p>
+    </header>
+
+    <section id="recommend" class="recommend" hidden>
+      <div class="recommend-text">
+        <strong id="recommend-title">检测到当前设备</strong>
+        <span id="recommend-desc"></span>
+      </div>
+      <a id="recommend-btn" class="btn primary" href="#" download>下载</a>
+    </section>
+
+    <section class="cards">
+      <article class="card" data-platform="macos">
+        <div class="card-head">
+          <div>
+            <h2>macOS</h2>
+            <p class="muted">macOS 11 及以上，`.app` 应用，解压后拖进「应用程序」即可。</p>
+          </div>
+          <div class="arch-switch" role="tablist" aria-label="macOS 芯片类型">
+            <button type="button" class="chip active" data-arch="arm64" role="tab" aria-selected="true">Apple 芯片</button>
+            <button type="button" class="chip" data-arch="x64" role="tab" aria-selected="false">Intel 芯片</button>
+          </div>
+        </div>
+        <div class="release-main" id="main-macos"></div>
+        <details class="history" id="history-macos" hidden>
+          <summary>历史版本</summary>
+          <ul class="history-list"></ul>
+        </details>
+        <ol class="steps">
+          <li>下载 zip 后双击解压，把 <code>AI Commit Board Worker.app</code> 拖进「应用程序」。</li>
+          <li>首次打开若被系统拦截，右键应用选「打开」；或在终端执行 <code>xattr -dr com.apple.quarantine /Applications/AI\ Commit\ Board\ Worker.app</code>。</li>
+          <li>打开后在「设置」里填看板地址（同一局域网如 <code>http://看板IP:8000</code>），保存即可开始追踪本机 Git 仓库。</li>
+        </ol>
+      </article>
+
+      <article class="card" data-platform="windows">
+        <div class="card-head">
+          <div>
+            <h2>Windows</h2>
+            <p class="muted">Windows 10 / 11 64 位，安装到当前用户目录，无需管理员权限。</p>
+          </div>
+          <div class="arch-switch single"><span class="chip active">64 位 (x64)</span></div>
+        </div>
+        <div class="release-main" id="main-windows"></div>
+        <details class="history" id="history-windows" hidden>
+          <summary>历史版本</summary>
+          <ul class="history-list"></ul>
+        </details>
+        <ol class="steps">
+          <li>下载 <code>Setup.exe</code> 后双击运行，按向导完成安装（默认装到当前用户目录）。</li>
+          <li>若出现「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」；系统需带 Edge WebView2 运行时（Win11 自带，Win10 一般已随 Edge 安装）。</li>
+          <li>启动后在「设置」里填看板地址（如 <code>http://看板IP:8000</code>），保存即可。</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="all" id="all-section" hidden>
+      <div class="section-head">
+        <h3>全部下载</h3>
+        <button type="button" class="link-btn" id="toggle-all">展开</button>
+      </div>
+      <div id="all-list" hidden></div>
+    </section>
+
+    <footer class="foot">
+      <span>下载地址：<a href="https://github.com/CCharlie-xiu/lan-code-supervision-download/releases">GitHub Releases</a> · 安装包校验值见各版本卡片。</span>
+      <a href="https://ccharlie-xiu.github.io/lan-code-supervision-download/">刷新本页</a>
+    </footer>
+  </main>
+
+  <script src="./download.js?v=1"></script>
+</body>
+</html>
