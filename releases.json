@@ -24,6 +24,18 @@
       "sha256": "0c55eecccacc30507bc93b7bd652e7f700a6f3a61554f8ef8105870deaad6443",
       "created_at": "2026-12-31",
       "notes": "Windows 10/11 64 位安装包；含 WebView2 依赖处理、UTF-8 Git 输出与控制台隐藏修复"
+    },
+    {
+      "version": "1.0.1",
+      "channel": "stable",
+      "platform": "macos",
+      "arch": "x64",
+      "filename": "ai-commit-board-worker-1.0.1-macos-x64.zip",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.1/ai-commit-board-worker-1.0.1-macos-x64.zip",
+      "size": 19882154,
+      "sha256": "38aee14cf6d9b731eeb3890f324bab78346a45809c261862281a0b9cad2b245a",
+      "created_at": "2026-12-31",
+      "notes": "Intel 芯片 Mac 安装包"
     }
   ]
 }
