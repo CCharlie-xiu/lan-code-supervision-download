@@ -72,6 +72,30 @@
       "sha256": "c8aecaa0d398282dbe9080a14e21102fa067d27b33039bd3c8cf246dff599f28",
       "created_at": "2026-12-31",
       "notes": "同步 1.0.4 修复（Intel 芯片 Mac）"
+    },
+    {
+      "version": "1.0.5",
+      "channel": "stable",
+      "platform": "windows",
+      "arch": "x64",
+      "filename": "ai-commit-board-worker-1.0.5-windows-x64-setup.exe",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.5/ai-commit-board-worker-1.0.5-windows-x64-setup.exe",
+      "size": 18745779,
+      "sha256": "efd8d36af6dc7dd926313bdc9175023c18c9b62fec7b13126c8d6ac3134dc58e",
+      "created_at": "2026-12-31",
+      "notes": "默认整机监听：Windows 监听所有本地固定磁盘（自动跳过系统目录），不再只扫用户主目录；含 1.0.4 全部修复"
+    },
+    {
+      "version": "1.0.5",
+      "channel": "stable",
+      "platform": "macos",
+      "arch": "x64",
+      "filename": "ai-commit-board-worker-1.0.5-macos-x64.zip",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.5/ai-commit-board-worker-1.0.5-macos-x64.zip",
+      "size": 19888474,
+      "sha256": "6e46d68e46cc585bdd4e89be2b43b758b7b700fe3cc4b34ba2acdde7c557dc04",
+      "created_at": "2026-12-31",
+      "notes": "默认整机监听与 1.0.4 全部修复（Intel 芯片 Mac）"
     }
   ]
 }
