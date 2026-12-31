@@ -16,18 +16,6 @@
     {
       "version": "1.0.1",
       "channel": "stable",
-      "platform": "windows",
-      "arch": "x64",
-      "filename": "ai-commit-board-worker-1.0.1-windows-x64-setup.exe",
-      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.1/ai-commit-board-worker-1.0.1-windows-x64-setup.exe",
-      "size": 18748386,
-      "sha256": "0c55eecccacc30507bc93b7bd652e7f700a6f3a61554f8ef8105870deaad6443",
-      "created_at": "2026-12-31",
-      "notes": "Windows 10/11 64 位安装包；含 WebView2 依赖处理、UTF-8 Git 输出与控制台隐藏修复"
-    },
-    {
-      "version": "1.0.1",
-      "channel": "stable",
       "platform": "macos",
       "arch": "x64",
       "filename": "ai-commit-board-worker-1.0.1-macos-x64.zip",
@@ -50,16 +38,16 @@
       "notes": "修复桌面端界面加载方式（本地路径 + 内置 HTTP 服务）、关闭窗口默认退出、设置页退出应用、Worker 父进程看护"
     },
     {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "channel": "stable",
-      "platform": "windows",
-      "arch": "x64",
-      "filename": "ai-commit-board-worker-1.0.2-windows-x64-setup.exe",
-      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.2/ai-commit-board-worker-1.0.2-windows-x64-setup.exe",
-      "size": 18743669,
-      "sha256": "85c621537d64daa818531139cabb3b126ede1a97b0d672914652ce42b2d0ba83",
+      "platform": "macos",
+      "arch": "arm64",
+      "filename": "ai-commit-board-worker-1.0.3-macos-arm64.zip",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.3/ai-commit-board-worker-1.0.3-macos-arm64.zip",
+      "size": 20619414,
+      "sha256": "6c6e931239bebc9c5fd95ad594d6c944fd6ad4912a128fac84aa8565509dbf1e",
       "created_at": "2026-12-31",
-      "notes": "修复 ERR_FILE_NOT_FOUND、关闭窗口退出与退出应用按钮、Worker 孤儿进程看护、卸载清理进程/自启/用户数据"
+      "notes": "桌面界面改为内联 HTML 直接加载，修复 Windows 白屏基础；关闭窗口退出与 Worker 父进程看护"
     }
   ]
 }
