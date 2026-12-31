@@ -50,16 +50,28 @@
       "notes": "桌面界面改为内联 HTML 直接加载，修复 Windows 白屏基础；关闭窗口退出与 Worker 父进程看护"
     },
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "channel": "stable",
       "platform": "windows",
       "arch": "x64",
-      "filename": "ai-commit-board-worker-1.0.3-windows-x64-setup.exe",
-      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.3/ai-commit-board-worker-1.0.3-windows-x64-setup.exe",
-      "size": 18744538,
-      "sha256": "daf5ce0a8aae446e9a2e5514e5c73f0c27721f41500bec1ce71eac51e645cea1",
+      "filename": "ai-commit-board-worker-1.0.4-windows-x64-setup.exe",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.4/ai-commit-board-worker-1.0.4-windows-x64-setup.exe",
+      "size": 18753916,
+      "sha256": "f666cbd7627a1e224dbc7917289c5ad51be5e872c1800f3a4bdd6e779fd3ef74",
       "created_at": "2026-12-31",
-      "notes": "修复 1.0.2 白屏：桌面界面改为内联 HTML 直接加载；关闭窗口退出、Worker 父进程看护、卸载清理进程/自启/数据"
+      "notes": "修复 Windows 桌面端启动：「Worker 未能在 10 秒内就绪 / Worker 已停止」（30 秒就绪等待、防止双 Worker 抢 8010、恢复健康后清除旧错误提示）、js_api 递归报错、安装器不再默认勾选开机自启、优先使用 Chrome 开关生效"
+    },
+    {
+      "version": "1.0.4",
+      "channel": "stable",
+      "platform": "macos",
+      "arch": "x64",
+      "filename": "ai-commit-board-worker-1.0.4-macos-x64.zip",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.4/ai-commit-board-worker-1.0.4-macos-x64.zip",
+      "size": 19885807,
+      "sha256": "c8aecaa0d398282dbe9080a14e21102fa067d27b33039bd3c8cf246dff599f28",
+      "created_at": "2026-12-31",
+      "notes": "同步 1.0.4 修复（Intel 芯片 Mac）"
     }
   ]
 }
