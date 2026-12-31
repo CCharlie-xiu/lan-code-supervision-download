@@ -12,6 +12,18 @@
       "sha256": "67212e61a33b2eb66691b3bc728224e0393586f1b67b10f0ba5013ba2466323c",
       "created_at": "2026-12-31",
       "notes": "支持下载页直接下载；修复 Windows 启动与打包路径；多机机器归属与未合并/仅本机标签"
+    },
+    {
+      "version": "1.0.1",
+      "channel": "stable",
+      "platform": "windows",
+      "arch": "x64",
+      "filename": "ai-commit-board-worker-1.0.1-windows-x64-setup.exe",
+      "url": "https://github.com/CCharlie-xiu/lan-code-supervision-download/releases/download/worker-v1.0.1/ai-commit-board-worker-1.0.1-windows-x64-setup.exe",
+      "size": 18748386,
+      "sha256": "0c55eecccacc30507bc93b7bd652e7f700a6f3a61554f8ef8105870deaad6443",
+      "created_at": "2026-12-31",
+      "notes": "Windows 10/11 64 位安装包；含 WebView2 依赖处理、UTF-8 Git 输出与控制台隐藏修复"
     }
   ]
 }
